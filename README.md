@@ -1,2 +1,2 @@
 # Mi_curso_python
-Proyectos del curso Python
+Cuadernos y laboratorios del curso Introduccion a Python.
