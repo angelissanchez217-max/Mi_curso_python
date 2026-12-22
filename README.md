@@ -1,18 +1,19 @@
-#Mi curso Python#  
-Cuadernos y laboratorios del curso Introduccion a Python, 
-de la Especializacion en IA y Machine Learning de Equality Academy.
+# Mi curso Python
+Cuadernos y laboratorios del curso Introducción a Python, 
+de la Especialización en IA y Machine Learning de Equality Academy.
 
-##Que aprendi##
+## Que aprendí
 -Variables, tipos de datos y operaciones
 -Condicionales y bucles
 -Listas , disccionarios y funciones
--Primeros pasos con datois en Python
+-Primeros pasos con datos en Python
 
-##Contenido##
+## Contenido
 -**Modulo 1**: ejercicios de fundamentos 
 -**Laboratorios**: laboratorios completados 
 
-##Como ver los cuadernos##
+## Cómo ver los cuadernos
 Haz clic en cualquier archivo .ipynb para verlo en GitHub.
-##Autor(a) 
-Angelis Sanchez
+
+## Autor(a) 
+[Angelis Sanchez]
